@@ -1,0 +1,7 @@
+dev\minhtaz\gdeleteitem\commands\ReloadCommand.class
+dev\minhtaz\gdeleteitem\commands\AdminCommand.class
+dev\minhtaz\gdeleteitem\commands\AdminCommandTabCompleter.class
+dev\minhtaz\gdeleteitem\utils\ConfigManager.class
+dev\minhtaz\gdeleteitem\GDeleteItem.class
+dev\minhtaz\gdeleteitem\listeners\PlayerJoinListener.class
+dev\minhtaz\gdeleteitem\listeners\ItemPickupListener.class

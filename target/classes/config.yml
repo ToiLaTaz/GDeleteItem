@@ -1,0 +1,60 @@
+# Danh sách item bị cấm (Material name hoặc Custom Model Data)
+# Ví dụ: "ELYTRA", "TNT", "SHULKER_SHELL", "SHULKER_BOX"
+banned-items:
+  - "ELYTRA"
+  - "TNT"
+  - "SHULKER_SHELL"
+  - "SHULKER_BOX"
+  - "WHITE_SHULKER_BOX"
+  - "ORANGE_SHULKER_BOX"
+  - "MAGENTA_SHULKER_BOX"
+  - "LIGHT_BLUE_SHULKER_BOX"
+  - "YELLOW_SHULKER_BOX"
+  - "LIME_SHULKER_BOX"
+  - "PINK_SHULKER_BOX"
+  - "GRAY_SHULKER_BOX"
+  - "LIGHT_GRAY_SHULKER_BOX"
+  - "CYAN_SHULKER_BOX"
+  - "PURPLE_SHULKER_BOX"
+  - "BLUE_SHULKER_BOX"
+  - "BROWN_SHULKER_BOX"
+  - "GREEN_SHULKER_BOX"
+  - "RED_SHULKER_BOX"
+  - "BLACK_SHULKER_BOX"
+
+# Thông báo khi xóa item
+messages:
+  item-removed: "&c&l[⚠] &fItem &e%item% &fbị cấm đã bị xóa khỏi inventory!"
+  reload-success: "&a&l[✓] &fĐã reload config thành công!"
+  reload-error: "&c&l[✗] &fCó lỗi khi reload config!"
+  admin:
+    item-added: "&a&l[✓] &fĐã thêm &e%item% &fvào danh sách cấm!"
+    item-removed: "&a&l[✓] &fĐã xóa &e%item% &fkhỏi danh sách cấm!"
+    item-exists: "&e&l[!] &fItem &e%item% &fđã có trong danh sách!"
+    item-not-found: "&c&l[✗] &fItem &e%item% &fkhông có trong danh sách!"
+    invalid-item: "&c&l[✗] &fItem không hợp lệ: &e%item%"
+    list-empty: "&e&l[!] &fKhông có item nào bị cấm!"
+    list-header: "&6&l=== Danh sách item bị cấm ==="
+    list-total: "&7Tổng số: &f%count% &7item"
+
+# Sound effect khi xóa item
+# Sound list: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+sound:
+  enabled: true
+  sound: "ENTITY_VILLAGER_NO"
+  volume: 1.0
+  pitch: 1.0
+
+# Bypass permissions
+bypass:
+  op: true              # Cho phép OP bypass
+  permission: true      # Cho phép dùng permission bypass
+  permission-node: "gdeleteitem.bypass"  # Permission
+
+# Task scheduler - kiểm tra inventory định kỳ
+scheduler:
+  enabled: true
+  interval-seconds: 5  # Kiểm tra mỗi 5 giây
+  check-on-join: true    # Kiểm tra khi player vào sv
+
+debug: false

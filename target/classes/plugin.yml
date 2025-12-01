@@ -1,0 +1,21 @@
+name: GDeleteItem
+version: 1.0.0
+main: dev.minhtaz.gdeleteitem.GDeleteItem
+api-version: '1.13'
+author: Minhtaz
+description: Plugin chặn và tự động xóa item bị cấm trong Minecraft
+
+commands:
+  gdeleteitem:
+    description: Lệnh quản lý plugin GDeleteItem
+    usage: /gdeleteitem <reload|add|remove|list>
+    permission: gdeleteitem.admin
+    aliases: [gdi]
+
+permissions:
+  gdeleteitem.admin:
+    description: Quyền admin cho plugin GDeleteItem
+    default: op
+  gdeleteitem.bypass:
+    description: Quyền bypass kiểm tra item bị cấm
+    default: false
